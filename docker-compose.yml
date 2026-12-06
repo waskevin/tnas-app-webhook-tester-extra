@@ -1,0 +1,8 @@
+services:
+  app:
+    image: tarampampam/webhook-tester:2.3.0
+    ports:
+      - "8080"
+    volumes:
+      - /data
+    restart: unless-stopped
